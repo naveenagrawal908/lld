@@ -1,0 +1,5 @@
+1. There is a parking lot having mutiple floors.
+2. Each floor has different occupanices and support different types of vehicles
+3. Reservation to be done after checking for empty slots.
+4. Payment should be calculated based on time.
+5. Vehicle and user info should be saved.
